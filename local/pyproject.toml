@@ -1,0 +1,13 @@
+[project]
+name = "context-diagnoser"
+version = "0.14.0"
+description = "ContextProv data pipeline and analysis workflows (scripts, not an installable package)."
+requires-python = ">=3.11"
+dependencies = [
+    "ijson>=3.5,<4",
+]
+
+[tool.uv]
+# The repository is a set of scripts that put their own directories on sys.path.
+# uv only provides the pinned interpreter and third-party dependencies.
+package = false

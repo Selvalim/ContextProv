@@ -1,0 +1,35 @@
+{
+  "name": "contextprov-local",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite frontend",
+    "build": "tsc -b frontend && vite build frontend",
+    "preview": "vite preview frontend",
+    "test": "cd frontend && tsx --tsconfig tsconfig.app.json --test tests/contextUnitProvenance.test.ts tests/contextUnitProvenanceGeometry.test.ts tests/contextUnitCardIncoming.test.ts tests/contextProvenanceLayout.test.ts tests/contextProvenanceVisibility.test.ts tests/diagnosisDagLayout.test.ts tests/localUnitChange.test.tsx tests/preservationTextDiff.test.ts",
+    "test:authority": "cd frontend && tsx --tsconfig tsconfig.app.json --test tests/contextUnitAuthority.test.ts tests/promptAuthority.test.ts"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.3.2",
+    "@dagrejs/dagre": "^3.1.1",
+    "antd": "^6.5.2",
+    "d3": "^7.9.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "24.3.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "tsx": "^4.20.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.5"
+  }
+}

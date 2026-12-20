@@ -1,0 +1,12 @@
+{
+  "name": "contextprov",
+  "version": "0.2.0-rc.10",
+  "description": "Analyze a local Codex trace and open the interactive ContextProv visualization.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ContextProv",
+    "shortDescription": "Trace context across Codex agents and operations.",
+    "longDescription": "Analyze a selected local Codex session and inspect its provenance, operation snapshots and diagnosis in one interactive report.",
+    "category": "Developer Tools"
+  }
+}

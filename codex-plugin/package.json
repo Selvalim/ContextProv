@@ -1,0 +1,32 @@
+{
+  "name": "contextprov",
+  "version": "0.2.0-rc.10",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "uv run --script run.py",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "antd": "6.5.2",
+    "@ant-design/icons": "6.3.2",
+    "d3": "7.9.0",
+    "@dagrejs/dagre": "3.1.1",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.62.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@types/d3": "7.4.3",
+    "typescript": "7.0.2"
+  }
+}
